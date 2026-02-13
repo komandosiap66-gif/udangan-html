@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan - [Nama Pasangan]</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #000, #fff); /* Hitam ke putih */
+            color: #fff;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.8); /* Semi-transparan hitam */
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+        }
+        h1, h2 {
+            color: #fff;
+        }
+        .dove {
+            position: absolute;
+            width: 50px;
+            height: auto;
+            animation: fly 5s linear infinite;
+        }
+        .dove.left {
+            left: -50px;
+            top: 20%;
+            animation-direction: normal;
+        }
+        .dove.right {
+            right: -50px;
+            top: 30%;
+            animation-direction: reverse;
+        }
+        @keyframes fly {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(100vw); }
+        }
+        iframe {
+            margin: 20px auto;
+            display: block;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Animasi Merpati -->
+    <img src="https://i.imgur.com/4Q8Z8jL.png" alt="Merpati" class="dove left"> <!-- Gambar merpati placeholder -->
+    <img src="https://i.imgur.com/4Q8Z8jL.png" alt="Merpati" class="dove right">
+
+    <div class="container">
+        <h1>Undangan Pernikahan</h1>
+        <h2>Kami Mengundang Anda</h2>
+        <p>Untuk menghadiri pernikahan kami:</p>
+        <p><strong>Pengantin Wanita:</strong> [Nama Wanita]</p>
+        <p><strong>Pengantin Pria:</strong> [Nama Pria]</p>
+        <p><strong>Tanggal:</strong> [Tanggal Pernikahan, e.g., 15 Desember 2023]</p>
+        <p><strong>Waktu:</strong> [Waktu, e.g., 10:00 WIB]</p>
+        <p><strong>Lokasi:</strong> [Lokasi, e.g., Gedung Serbaguna, Jakarta]</p>
+        <p>RSVP: [Kontak, e.g., 08123456789]</p>
+        
+        <!-- Musik: Embed YouTube untuk "Everything U Are" oleh Hindia -->
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&loop=1&playlist=dQw4w9WgXcQ" allowfullscreen></iframe>
+        <!-- Catatan: Ganti "dQw4w9WgXcQ" dengan ID video YouTube asli untuk "Everything U Are" oleh Hindia. Cari di YouTube, ambil ID dari URL (e.g., jika URL https://www.youtube.com/watch?v=abc123, ID-nya abc123). -->
+    </div>
+</body>
+</html>
